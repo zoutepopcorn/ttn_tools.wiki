@@ -1,4 +1,4 @@
-LoRa / The Things Network Tools:
+#LoRa / The Things Network Tools:
 
 [pothos](https://github.com/pothosware/pothos/wiki)
 
@@ -6,7 +6,7 @@ LoRa / The Things Network Tools:
 
 [CLI](https://www.thethingsnetwork.org/docs/cli/)
 
-Free broakers
+##Free iot hosting
 
 cloudmqtt.com (mqtt bridge)
 
