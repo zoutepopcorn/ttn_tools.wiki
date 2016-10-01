@@ -15,6 +15,7 @@
 
 ##www.thethings.io
 ###Not tested yet
+### Its only 14 days :(
 [![Screenshot_2016-10-01-10-20-30.png](https://s13.postimg.org/6pf1921hj/Screenshot_2016_10_01_10_20_30.png)](https://postimg.org/image/qwsh1cyyr/)
 
 ###www.carriots.com
